@@ -7,7 +7,6 @@ Chương trình hỗ trợ hai thuật toán AI: **Minimax** và **Alpha-Beta Pr
 
 ## 📋 Mục lục
 
-- 
 - [Cấu trúc dự án](#-cấu-trúc-dự-án)
 - [Cách chạy chương trình](#-cách-chạy-chương-trình)
   - [Chế độ chơi game](#1-chế-độ-chơi-game-người-vs-ai)
@@ -51,46 +50,7 @@ CaroAI/
         └── test_positions.py    #   Các thế cờ test
 ```
 
----
 
-## 🔧 Cài đặt
-
-### Bước 1: Kiểm tra phiên bản Python
-
-```bash
-python --version
-```
-
-> Yêu cầu Python **>= 3.10**. Nếu chưa có, tải tại [python.org](https://www.python.org/downloads/).
-
-### Bước 2: Clone hoặc tải mã nguồn
-
-```bash
-git clone <repository-url>
-cd CaroAI
-```
-
-### Bước 3: (Không bắt buộc) Tạo môi trường ảo
-
-```bash
-python -m venv venv
-
-# Windows
-venv\Scripts\activate
-
-# macOS / Linux
-source venv/bin/activate
-```
-
-### Bước 4: Cài đặt dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-> **Lưu ý:** Dự án chỉ sử dụng thư viện chuẩn Python, nên bước này sẽ không cài thêm gói nào.
-
----
 
 ## 🚀 Cách chạy chương trình
 
@@ -173,28 +133,6 @@ Same Decision     : True
 > MINIMAX_DEPTH = 3
 > ALPHABETA_DEPTH = 3
 > ```
-
----
-
-## ⚙ Cấu hình
-
-Tất cả cấu hình tập trung tại file **`source_code/config.py`**:
-
-| Tham số           | Mặc định | Mô tả                                        |
-|-------------------|----------|-----------------------------------------------|
-| `BOARD_SIZE`      | `9`      | Kích thước bàn cờ (9×9)                       |
-| `WIN_LENGTH`      | `4`      | Số quân liên tiếp để thắng                    |
-| `MAX_DEPTH`       | `4`      | Độ sâu tìm kiếm mặc định                     |
-| `PLAYER_SYMBOL`   | `1`      | Ký hiệu người chơi                            |
-| `AI_SYMBOL`       | `-1`     | Ký hiệu AI                                    |
-| `MOVE_RADIUS`     | `2`      | Bán kính sinh nước đi ứng viên                |
-| `DEFENSE_WEIGHT`  | `1.1`    | Hệ số phòng thủ                               |
-| `DEBUG_MODE`      | `False`  | Bật/tắt log debug                              |
-| `BENCHMARK_RUNS`  | `20`     | Số lần lặp benchmark                           |
-
-> **Khuyến nghị độ sâu:**  
-> - Minimax: `3–4` (do độ phức tạp tăng theo hàm mũ)  
-> - Alpha-Beta: `5–6` (cắt tỉa giúp đi sâu hơn)
 
 ---
 
