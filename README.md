@@ -7,24 +7,15 @@ Chương trình hỗ trợ hai thuật toán AI: **Minimax** và **Alpha-Beta Pr
 
 ## 📋 Mục lục
 
-- [Yêu cầu hệ thống](#-yêu-cầu-hệ-thống)
+- 
 - [Cấu trúc dự án](#-cấu-trúc-dự-án)
-- [Cài đặt](#-cài-đặt)
 - [Cách chạy chương trình](#-cách-chạy-chương-trình)
   - [Chế độ chơi game](#1-chế-độ-chơi-game-người-vs-ai)
   - [Chế độ benchmark](#2-chế-độ-benchmark)
-- [Cấu hình](#-cấu-hình)
 - [Hướng dẫn chơi](#-hướng-dẫn-chơi)
 
 ---
 
-## 🖥 Yêu cầu hệ thống
-
-| Yêu cầu        | Chi tiết                        |
-|-----------------|---------------------------------|
-| **Python**      | >= 3.10                         |
-| **Hệ điều hành** | Windows / macOS / Linux        |
-| **Thư viện**    | Chỉ dùng Python Standard Library (không cần cài thêm gói nào) |
 
 ---
 
